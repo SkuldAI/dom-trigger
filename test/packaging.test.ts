@@ -62,7 +62,7 @@ describe('the built package', () => {
     expect(node(['-p', `require('${pkg.name}/package.json').version`])).toBe(pkg.version);
   });
 
-  it('imports nothing but its own files at runtime (no @codeinkit/flows, no dependency)', () => {
+  it('imports nothing but its own files at runtime (no @skuldai/flows, no dependency)', () => {
     for (const dir of ['dist/cjs', 'dist/esm']) {
       for (const file of ['index.js', 'dom-trigger.js', 'emitter.js', 'modules.js', 'names.js', 'types.js']) {
         const source = readFileSync(join(root, dir, file), 'utf8');

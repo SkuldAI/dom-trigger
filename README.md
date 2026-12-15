@@ -1,9 +1,9 @@
 # @skuldai/dom-trigger
 
-DOM CustomEvent trigger for [@codeinkit/flows](https://github.com/SkuldAI/flows): components dispatch
+DOM CustomEvent trigger for [@skuldai/flows](https://github.com/SkuldAI/flows): components dispatch
 `flows:domain.verb` events, and a UI flow runs.
 
-It is the client twin of `@codeinkit/http-trigger`. On the server an HTTP request starts a flow; in the
+It is the client twin of `@skuldai/http-trigger`. On the server an HTTP request starts a flow; in the
 browser a DOM event does:
 
 ```
@@ -18,16 +18,16 @@ browser a DOM event does:
 ## Install
 
 ```sh
-npm i @skuldai/dom-trigger @codeinkit/flows
+npm i @skuldai/dom-trigger @skuldai/flows
 ```
 
-`@codeinkit/flows` `^4.0.0-alpha.1` is a peer dependency.
+`@skuldai/flows` `^4.0.0` is a peer dependency.
 
 ## Quick start
 
 ```ts
 // main.tsx
-import { Flows } from '@codeinkit/flows/core'; // the browser entry
+import { Flows } from '@skuldai/flows/core'; // the browser entry
 import { DomTrigger, createDomPort } from '@skuldai/dom-trigger';
 
 const flows = new Flows({ ports: { dom: createDomPort(), api } });
@@ -228,12 +228,12 @@ export default [
 ];
 ```
 
-`withTimeout` and `withRetry` of [`@codeinkit/flows-hoa`](https://github.com/SkuldAI/flows-hoa) honour
+`withTimeout` and `withRetry` of [`@skuldai/flows-hoa`](https://github.com/SkuldAI/flows-hoa) honour
 `ctx.signal`: the wrapped action gets a signal that aborts on timeout and when the trigger cancels the
 run, and a retry does not start another attempt after an abort.
 
 ```ts
-import { withTimeout } from '@codeinkit/flows-hoa';
+import { withTimeout } from '@skuldai/flows-hoa';
 
 export default [withTimeout(search, { ms: 5000 })];
 ```
@@ -272,7 +272,7 @@ new DomTrigger(flows, {
 });
 ```
 
-`flows` is anything with `execute(name, input, scope, { signal, runId })`: the `@codeinkit/flows/core`
+`flows` is anything with `execute(name, input, scope, { signal, runId })`: the `@skuldai/flows/core`
 entry, the Node entry, or a test double.
 
 | method | |

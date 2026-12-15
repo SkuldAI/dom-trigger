@@ -1,4 +1,4 @@
-import { Flows } from '@codeinkit/flows/core';
+import { Flows } from '@skuldai/flows/core';
 
 import { DomTrigger } from '../src';
 import type { DomTriggerData } from '../src';

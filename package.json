@@ -1,7 +1,7 @@
 {
   "name": "@skuldai/dom-trigger",
   "version": "0.2.0",
-  "description": "DOM CustomEvent trigger for @codeinkit/flows: run UI flows from `flows:domain.verb` events dispatched on the document.",
+  "description": "DOM CustomEvent trigger for @skuldai/flows: run UI flows from `flows:domain.verb` events dispatched on the document.",
   "license": "MIT",
   "author": "codeinkit dev team",
   "repository": {
@@ -51,11 +51,11 @@
     "prepublishOnly": "npm run typecheck && npm run build && npm test"
   },
   "peerDependencies": {
-    "@codeinkit/flows": "^4.0.0-alpha.1"
+    "@skuldai/flows": "^4.0.0"
   },
   "devDependencies": {
-    "@codeinkit/flows": "4.0.0-alpha.1",
-    "@codeinkit/flows-hoa": "0.2.0-alpha.0",
+    "@skuldai/flows": "4.0.0",
+    "@skuldai/flows-hoa": "0.2.0",
     "@types/jest": "^29.5.14",
     "@types/node": "^22.10.0",
     "jest": "^29.7.0",

@@ -1,4 +1,4 @@
-import type { ActionContext } from '@codeinkit/flows/core';
+import type { ActionContext } from '@skuldai/flows/core';
 
 import { abortableDelay, fire, setup, signalOf, tick } from './helpers';
 

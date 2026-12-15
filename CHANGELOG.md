@@ -8,6 +8,8 @@ code is the same, only the name differs.
 - The package is renamed to `@skuldai/dom-trigger` (the repository moved to
   [SkuldAI/dom-trigger](https://github.com/SkuldAI/dom-trigger)). The old npm name `@codeinkit/dom-trigger` keeps
   working but will be deprecated. No API change.
+- The peer dependency and the dev/test imports moved from `@codeinkit/flows` and `@codeinkit/flows-hoa` to
+  `@skuldai/flows` (`^4.0.0`) and `@skuldai/flows-hoa`.
 
 ## 0.2.0-alpha.0
 

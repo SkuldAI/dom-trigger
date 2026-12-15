@@ -20,7 +20,7 @@ export interface ExecuteOptions {
   runId?: string;
 }
 
-/** the part of a `Flows` instance the trigger uses. Both `@codeinkit/flows` and `@codeinkit/flows/core` fit */
+/** the part of a `Flows` instance the trigger uses. Both `@skuldai/flows` and `@skuldai/flows/core` fit */
 export interface FlowsLike {
   execute(name: string, input: any, scope?: any, options?: ExecuteOptions): Promise<unknown>;
   registerModules?(modules: Record<string, unknown>, options?: { base?: string }): string[];
