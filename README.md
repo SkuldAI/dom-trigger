@@ -15,12 +15,10 @@ browser a DOM event does:
 - Every run gets an `AbortSignal` and a `runId`, so searches can be cancelled and runs can be traced.
 - Framework-agnostic (no React), safe to import on the server, no runtime dependencies.
 
-> Alpha. The API may still change before `0.1.0`.
-
 ## Install
 
 ```sh
-npm i @skuldai/dom-trigger@next @codeinkit/flows@next
+npm i @skuldai/dom-trigger @codeinkit/flows
 ```
 
 `@codeinkit/flows` `^4.0.0-alpha.1` is a peer dependency.
