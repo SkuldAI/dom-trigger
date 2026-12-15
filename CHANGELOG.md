@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- The package is renamed to `@skuldai/dom-trigger` (the repository moved to
+  [SkuldAI/dom-trigger](https://github.com/SkuldAI/dom-trigger)). The old npm name `@codeinkit/dom-trigger` keeps
+  working but will be deprecated. No API change.
+
 ## 0.2.0-alpha.0
 
 Additive, nothing that worked in 0.1.0-alpha.0 changes.

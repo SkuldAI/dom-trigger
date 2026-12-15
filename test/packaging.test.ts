@@ -43,14 +43,14 @@ describe('the built package', () => {
     expect(pkg.sideEffects).toBe(false);
   });
 
-  it("works with require('@codeinkit/dom-trigger')", () => {
+  it("works with require('@skuldai/dom-trigger')", () => {
     const out = JSON.parse(node(['-e', `const m = require('${pkg.name}');${SMOKE}`]));
 
     expect(out).toEqual({ exports: EXPORTS, noop: 'function', handled: true, flowId: 'a', detail: { n: 1 } });
     expect(node(['-p', `require.resolve('${pkg.name}')`])).toBe(join(root, 'dist/cjs/index.js'));
   });
 
-  it("works with import '@codeinkit/dom-trigger'", () => {
+  it("works with import '@skuldai/dom-trigger'", () => {
     const out = JSON.parse(node(['--input-type=module', '-e', `const m = await import('${pkg.name}');${SMOKE}`]));
 
     expect(out).toEqual({ exports: EXPORTS, noop: 'function', handled: true, flowId: 'a', detail: { n: 1 } });

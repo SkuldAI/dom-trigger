@@ -1,17 +1,17 @@
 {
-  "name": "@codeinkit/dom-trigger",
+  "name": "@skuldai/dom-trigger",
   "version": "0.2.0-alpha.0",
   "description": "DOM CustomEvent trigger for @codeinkit/flows: run UI flows from `flows:domain.verb` events dispatched on the document.",
   "license": "MIT",
   "author": "codeinkit dev team",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/amitmtrn/dom-trigger.git"
+    "url": "git+https://github.com/SkuldAI/dom-trigger.git"
   },
   "bugs": {
-    "url": "https://github.com/amitmtrn/dom-trigger/issues"
+    "url": "https://github.com/SkuldAI/dom-trigger/issues"
   },
-  "homepage": "https://github.com/amitmtrn/dom-trigger#readme",
+  "homepage": "https://github.com/SkuldAI/dom-trigger#readme",
   "keywords": [
     "flows",
     "trigger",
@@ -19,6 +19,9 @@
     "customevent",
     "ui"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "sideEffects": false,
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
