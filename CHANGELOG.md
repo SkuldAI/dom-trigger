@@ -1,9 +1,9 @@
 # Changelog
 
-## 0.1.0
+## 0.2.0
 
 The first stable release under the new name `@skuldai/dom-trigger`. It contains everything from `0.2.0-alpha.0`: the
-code is the same, only the version and the name differ.
+code is the same, only the name differs.
 
 - The package is renamed to `@skuldai/dom-trigger` (the repository moved to
   [SkuldAI/dom-trigger](https://github.com/SkuldAI/dom-trigger)). The old npm name `@codeinkit/dom-trigger` keeps
