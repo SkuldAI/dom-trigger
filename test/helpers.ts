@@ -1,5 +1,5 @@
-import { Flows } from '@codeinkit/flows/core';
-import type { ActionContext } from '@codeinkit/flows/core';
+import { Flows } from '@skuldai/flows/core';
+import type { ActionContext } from '@skuldai/flows/core';
 
 import { DomTrigger } from '../src';
 import type { DomTriggerOptions, RunStatus } from '../src';

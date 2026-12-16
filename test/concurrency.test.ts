@@ -1,5 +1,5 @@
-import { withTimeout } from '@codeinkit/flows-hoa';
-import type { ActionContext } from '@codeinkit/flows/core';
+import { withTimeout } from '@skuldai/flows-hoa';
+import type { ActionContext } from '@skuldai/flows/core';
 
 import type { DomTriggerData } from '../src';
 import { abortableDelay, deferred, fire, setup, signalOf, tick } from './helpers';

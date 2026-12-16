@@ -1,7 +1,7 @@
 /**
  * Type-level tests of 0.2.0. Not run by jest: compiled by `npm run typecheck` (tsconfig.test.json).
  */
-import { Flows } from '@codeinkit/flows/core';
+import { Flows } from '@skuldai/flows/core';
 
 import { DomTrigger, createDomPort, createEmitter, resolveFlowModules } from '../src';
 import type { DomPort, Emitter, EventMapLike, FlowSelector, ResolvedFlowModule } from '../src';

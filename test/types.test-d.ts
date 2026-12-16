@@ -2,8 +2,8 @@
  * Type-level tests. Not run by jest: compiled by `npm run typecheck` (tsconfig.test.json).
  * Every `@ts-expect-error` fails the typecheck when the line below it stops being an error.
  */
-import { Flows as NodeFlows } from '@codeinkit/flows';
-import { Flows as CoreFlows } from '@codeinkit/flows/core';
+import { Flows as NodeFlows } from '@skuldai/flows';
+import { Flows as CoreFlows } from '@skuldai/flows/core';
 
 import { DomTrigger, createDomPort, createEmitter } from '../src';
 import type { DomEventMap, FlowsLike, RunStatus, SchemaLike, TriggerDef } from '../src';
@@ -75,7 +75,7 @@ export function documentEventMap(): void {
 }
 
 export function triggerTypes(): void {
-  // both entries of @codeinkit/flows are FlowsLike, and so is anything with execute()
+  // both entries of @skuldai/flows are FlowsLike, and so is anything with execute()
   const core: FlowsLike = new CoreFlows();
   const nodeEntry: FlowsLike = new NodeFlows();
   const minimal: FlowsLike = { execute: async () => ({}) };

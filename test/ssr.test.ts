@@ -1,7 +1,7 @@
 /**
  * @jest-environment node
  */
-import { Flows } from '@codeinkit/flows/core';
+import { Flows } from '@skuldai/flows/core';
 
 import { DomTrigger, createDomPort, createEmitter } from '../src';
 

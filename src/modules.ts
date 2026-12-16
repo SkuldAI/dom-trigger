@@ -29,7 +29,7 @@ export interface ResolvedFlowModule {
 
 /**
  * The flow modules of an eager `import.meta.glob` object with their flow ids.
- * Must stay the same algorithm as `Flows#registerModules` of @codeinkit/flows 4.0.0-alpha.1
+ * Must stay the same algorithm as `Flows#registerModules` of @skuldai/flows 4.0.0
  * (test/modules.test.ts has the parity test): modules without an array `default` are skipped.
  */
 export function resolveFlowModules(modules: Record<string, unknown>, base?: string): ResolvedFlowModule[] {

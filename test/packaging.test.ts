@@ -43,14 +43,14 @@ describe('the built package', () => {
     expect(pkg.sideEffects).toBe(false);
   });
 
-  it("works with require('@codeinkit/dom-trigger')", () => {
+  it("works with require('@skuldai/dom-trigger')", () => {
     const out = JSON.parse(node(['-e', `const m = require('${pkg.name}');${SMOKE}`]));
 
     expect(out).toEqual({ exports: EXPORTS, noop: 'function', handled: true, flowId: 'a', detail: { n: 1 } });
     expect(node(['-p', `require.resolve('${pkg.name}')`])).toBe(join(root, 'dist/cjs/index.js'));
   });
 
-  it("works with import '@codeinkit/dom-trigger'", () => {
+  it("works with import '@skuldai/dom-trigger'", () => {
     const out = JSON.parse(node(['--input-type=module', '-e', `const m = await import('${pkg.name}');${SMOKE}`]));
 
     expect(out).toEqual({ exports: EXPORTS, noop: 'function', handled: true, flowId: 'a', detail: { n: 1 } });
@@ -62,7 +62,7 @@ describe('the built package', () => {
     expect(node(['-p', `require('${pkg.name}/package.json').version`])).toBe(pkg.version);
   });
 
-  it('imports nothing but its own files at runtime (no @codeinkit/flows, no dependency)', () => {
+  it('imports nothing but its own files at runtime (no @skuldai/flows, no dependency)', () => {
     for (const dir of ['dist/cjs', 'dist/esm']) {
       for (const file of ['index.js', 'dom-trigger.js', 'emitter.js', 'modules.js', 'names.js', 'types.js']) {
         const source = readFileSync(join(root, dir, file), 'utf8');

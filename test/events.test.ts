@@ -1,5 +1,5 @@
-import { SupportedHooks } from '@codeinkit/flows/core';
-import type { ActionContext } from '@codeinkit/flows/core';
+import { SupportedHooks } from '@skuldai/flows/core';
+import type { ActionContext } from '@skuldai/flows/core';
 
 import { createEmitter } from '../src';
 import type { DomTriggerData, RunStatus } from '../src';
